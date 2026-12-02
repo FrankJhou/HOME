@@ -32,3 +32,5 @@
 - [20261031石化行情分析](petchem_monthly_2026-10.md)
 - [20261116石化行情分析](petchem_daily_2026-11-16.md)
 - [20261123石化行情分析](petchem_daily_2026-11-23.md)
+- [2026113石化行情分析](petchem_monthly_2026-11.md)
+- [20261201石化行情分析](petchem_daily_2026-12-01.md)
