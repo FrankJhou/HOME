@@ -4,6 +4,8 @@
 > 1.原油，包含Dubai,Brent,WTI(單位usd/bal及usd/ton並列)，2.Nathpha(單位是USD/TON)3.isomer xylene,4.ethylene,5.propylene,6.benzene,7.toluene,
 > 8.ox,9.px,備註來源及交易條件(如fob/cfr),利用表格整理,要簡單明瞭,最後針對每個產品的價格變化進行分析與說明
 
+## 2027
+
 ## 2026
 - [2026年度石化行情分析](petchem_annual_2026.md)
 - [202612月月度石化行情分析](petchem_monthly_2026-12.md)
